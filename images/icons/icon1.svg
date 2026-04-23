@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="75" height="75" viewBox="0 0 28.605 82.008">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_2797" data-name="Rectangle 2797" width="28.605" height="82.008" fill="#a47955"/>
+    </clipPath>
+  </defs>
+  <g id="Group_1489" data-name="Group 1489" transform="translate(0 0)">
+    <g id="Group_1488" data-name="Group 1488" transform="translate(0 0)" clip-path="url(#clip-path)">
+      <path id="Path_2048" data-name="Path 2048" d="M28.6,82.008H0V67.015H1.809L1.92,12.7,12.165,2.89V8.444c.009,1.494.015,2.982-.006,4.477l-.013,18.418c0,.118,0,.223-.006.334v.362l-.3.27a.953.953,0,0,1-.118.071v.4h5.121v-.383l-.435-.146L16.363,0l9.853,9.641.009-.015.4.375v.313l.152,56.7H28.6ZM1.4,80.591H27.2V68.435H25.376v-.709L25.109,10.5l-.131-.118-7.2-7.02.028,27.789.041.019.3.161.062.334a13.174,13.174,0,0,1,.009,1.884l-.071.52-.762.111a.878.878,0,0,1-.173.006H10.542l-.227-.814.137-2.12.214-.062a.406.406,0,0,1,.075-.041l.015-18.239c.013-1.494.006-2.982.006-4.47-.006-.743-.006-1.494-.006-2.244L3.323,13.31,3.214,68.435H1.4Zm9.977-48.918.049.013Z" transform="translate(0 -0.001)" fill="#a47955"/>
+      <rect id="Rectangle_2789" data-name="Rectangle 2789" width="27.203" height="0.94" transform="translate(0.702 68.191)" fill="#a47955"/>
+      <rect id="Rectangle_2790" data-name="Rectangle 2790" width="27.203" height="0.94" transform="translate(0.702 69.848)" fill="#a47955"/>
+      <rect id="Rectangle_2791" data-name="Rectangle 2791" width="27.203" height="0.94" transform="translate(0.702 71.505)" fill="#a47955"/>
+      <rect id="Rectangle_2792" data-name="Rectangle 2792" width="27.203" height="0.94" transform="translate(0.702 73.162)" fill="#a47955"/>
+      <rect id="Rectangle_2793" data-name="Rectangle 2793" width="27.203" height="0.94" transform="translate(0.702 74.819)" fill="#a47955"/>
+      <rect id="Rectangle_2794" data-name="Rectangle 2794" width="27.203" height="0.94" transform="translate(0.702 76.476)" fill="#a47955"/>
+      <rect id="Rectangle_2795" data-name="Rectangle 2795" width="27.203" height="0.94" transform="translate(0.702 78.133)" fill="#a47955"/>
+      <rect id="Rectangle_2796" data-name="Rectangle 2796" width="27.203" height="0.94" transform="translate(0.702 79.793)" fill="#a47955"/>
+    </g>
+  </g>
+</svg>
